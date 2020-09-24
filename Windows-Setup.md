@@ -55,5 +55,3 @@ A Jupyter Lab session should now open up automatically in your default browser, 
 The browser should look similar to the display shown below.
 
 <img src="img/md/jupyter-lab-home.jpg" width="75%"></img>
-
-https://ciakovx.github.io/using_jupyter_notebooks.html
